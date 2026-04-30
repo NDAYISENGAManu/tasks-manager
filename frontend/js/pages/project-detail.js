@@ -161,8 +161,8 @@ const collectTask = () => ({
 });
 
 // ── Task create/edit modal ────────────────────────────────────────────────────
-const openTaskModal = (taskId = null) => {
-  const task   = taskId ? allTasks.find((t) => String(t.id) === String(taskId)) : null;
+const openTaskModal = (taskId = undefined) => {
+  const task   = taskId ? allTasks.find((t) => String(t.id) === String(taskId)) : undefined;
   const isEdit = !!task;
   openModal({
     title: isEdit ? '✏️ Edit Task' : '➕ New Task',

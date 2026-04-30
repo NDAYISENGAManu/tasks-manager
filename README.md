@@ -1,21 +1,17 @@
-# 📋 TaskBoard
+# TaskBoard
 
-A lightweight, full-stack team task management application. Users can register, log in, create projects, and manage tasks with statuses — all from a clean, dark-themed UI.
-
----
+A lightweight, full-stack team task management application. Users can register, log in, create projects, and manage tasks with statuses all from a clean UI.
 
 ## Tech Stack
 
-| Layer      | Choice                        | Why                                                                                          |
-|------------|-------------------------------|----------------------------------------------------------------------------------------------|
-| Backend    | Node.js + Express             | Minimal, flexible, and ideal for building JSON REST APIs quickly                             |
-| ORM        | Sequelize                     | Prevents raw SQL injection; supports MySQL in prod and SQLite in-memory for testing          |
-| Database   | MySQL                         | Reliable relational DB well-suited to this data model                                        |
-| Auth       | JWT (jsonwebtoken)            | Stateless — no session store needed; token is verified on every request                      |
-| Passwords  | bcryptjs                      | Industry-standard adaptive hashing; cost factor 12                                           |
-| Validation | express-validator             | Declarative, per-field validation before logic runs                                          |
-| Tests      | Jest + Supertest              | Full HTTP integration tests with a single `npm test` command; SQLite keeps them DB-free      |
-| Frontend   | Vanilla HTML + CSS + ES Modules | Zero build step; clean modular structure with `import`/`export`                            |
+Backend = Node.js + Express Minimal, flexible, and ideal for building JSON REST APIs quickly
+ORM = Sequelize Prevents raw SQL injection; supports MySQL in prod and SQLite in-memory for testing
+Database = MySQL Reliable relational DB well-suited to this data model
+Auth = JWT (jsonwebtoken) Stateless — no session store needed; token is verified on every request
+Passwords = bcryptjs Industry-standard adaptive hashing; cost factor 12
+Validation = express-validator Declarative, per-field validation before logic runs
+Tests = Jest + Supertest  Full HTTP integration tests with a single `npm test` command; SQLite keeps them DB-free      
+Frontend = Vanilla HTML + CSS + ES Modules; clean modular structure with `import`/`export`                            
 
 **Why JWT over sessions?** JWT is stateless — the server doesn't need to store session data, making the API horizontally scalable. The trade-off is that tokens cannot be individually revoked before expiry (noted in Limitations).
 
